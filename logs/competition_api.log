@@ -1,0 +1,1212 @@
+2026-11-06 12:50:35.408 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 12:50:35.408 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 12:50:35.409 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 12:50:35.409 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 12:50:59.987 | WARNING  | src.competition_api:init_agent:73 - SYS-Failed to load checkpoint: no such column: collections.topic. Initializing fresh agent.
+2026-11-06 12:50:59.987 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 12:50:59.987 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 12:50:59.988 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 12:53:52.733 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 12:53:52.734 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 12:53:52.734 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 12:53:52.734 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 12:54:01.473 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 12:54:01.473 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 12:54:01.475 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 12:54:01.475 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 12:54:01.475 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 12:54:01.475 | INFO     | src.competition_api:startup_event:113 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 12:54:01.475 | INFO     | src.competition_api:startup_event:118 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 12:54:02.112 | INFO     | src.competition_api:startup_event:124 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 12:54:22.953 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 12:54:23.656 | ERROR    | src.competition_api:get_trading_decision:268 - SYS-Error in trading_action: 'dict' object has no attribute 'dimensionality'
+2026-11-06 12:55:19.415 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 12:55:19.415 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 12:55:19.415 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 12:55:19.415 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 12:55:27.020 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 12:55:27.020 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 12:55:27.020 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 12:55:27.021 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 12:55:27.021 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 12:55:27.021 | INFO     | src.competition_api:startup_event:113 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 12:55:27.021 | INFO     | src.competition_api:startup_event:118 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 12:55:27.704 | INFO     | src.competition_api:startup_event:124 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 12:55:53.775 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 12:55:54.018 | ERROR    | src.competition_api:get_trading_decision:269 - SYS-Error in trading_action:
+Traceback (most recent call last):
+  File "E:\Data Science Study\Project\Cognyx\src\competition_api.py", line 245, in get_trading_decision
+    agent.step(market_info=market_info, run_mode=RunMode.TEST, task_type=agent.task_type)
+  File "E:\Data Science Study\Project\Cognyx\src\agent.py", line 422, in step
+    self._handling_new_information(market_info, run_mode)
+  File "E:\Data Science Study\Project\Cognyx\src\agent.py", line 105, in _handling_new_information
+    self.memory_db.add_memory(
+  File "E:\Data Science Study\Project\Cognyx\src\memory_db.py", line 205, in add_memory
+    raise e
+  File "E:\Data Science Study\Project\Cognyx\src\memory_db.py", line 184, in add_memory
+    self.collection.add(
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\models\Collection.py", line 168, in add
+    self._client._add(ids, self.id, embeddings, metadatas, documents, uris)
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\segment.py", line 362, in _add
+    self._manager.hint_use_collection(collection_id, t.Operation.ADD)
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\manager\local.py", line 205, in hint_use_collection
+    instance = self.get_segment(collection_id, type)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\manager\local.py", line 192, in get_segment
+    instance = self._instance(segment)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\manager\local.py", line 221, in _instance
+    instance = cls(self._system, segment)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\vector\local_persistent_hnsw.py", line 110, in __init__
+    self._dimensionality = self._persist_data.dimensionality
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'dimensionality'
+
+2026-11-06 12:57:06.070 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 12:57:06.070 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 12:57:06.070 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 12:57:06.070 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 12:57:21.740 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 12:57:21.740 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 12:57:21.740 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 12:57:21.740 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 12:57:21.740 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 12:57:21.741 | INFO     | src.competition_api:startup_event:113 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 12:57:21.741 | INFO     | src.competition_api:startup_event:118 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 12:57:22.231 | INFO     | src.competition_api:startup_event:124 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 12:57:51.522 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 12:57:51.746 | ERROR    | src.competition_api:get_trading_decision:269 - SYS-Error in trading_action:
+Traceback (most recent call last):
+  File "E:\Data Science Study\Project\Cognyx\src\competition_api.py", line 245, in get_trading_decision
+    agent.step(market_info=market_info, run_mode=RunMode.TEST, task_type=agent.task_type)
+  File "E:\Data Science Study\Project\Cognyx\src\agent.py", line 422, in step
+    self._handling_new_information(market_info, run_mode)
+  File "E:\Data Science Study\Project\Cognyx\src\agent.py", line 105, in _handling_new_information
+    self.memory_db.add_memory(
+  File "E:\Data Science Study\Project\Cognyx\src\memory_db.py", line 205, in add_memory
+    raise e
+  File "E:\Data Science Study\Project\Cognyx\src\memory_db.py", line 184, in add_memory
+    self.collection.add(
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\models\Collection.py", line 168, in add
+    self._client._add(ids, self.id, embeddings, metadatas, documents, uris)
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\segment.py", line 362, in _add
+    self._manager.hint_use_collection(collection_id, t.Operation.ADD)
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\manager\local.py", line 205, in hint_use_collection
+    instance = self.get_segment(collection_id, type)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\manager\local.py", line 192, in get_segment
+    instance = self._instance(segment)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\manager\local.py", line 221, in _instance
+    instance = cls(self._system, segment)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\vector\local_persistent_hnsw.py", line 128, in __init__
+    self._init_index(self._dimensionality)
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\vector\local_persistent_hnsw.py", line 164, in _init_index
+    index = hnswlib.Index(space=self._params.space, dim=dimensionality)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: __init__(): incompatible constructor arguments. The following argument types are supported:
+    1. hnswlib.Index(params: dict)
+    2. hnswlib.Index(index: hnswlib.Index)
+    3. hnswlib.Index(space: str, dim: typing.SupportsInt | typing.SupportsIndex)
+
+Invoked with: kwargs: space='l2', dim=None
+
+2026-11-06 12:59:27.688 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 12:59:27.689 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 12:59:27.689 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 12:59:27.689 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 12:59:36.222 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 12:59:36.223 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 12:59:36.223 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 12:59:36.223 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 12:59:36.223 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 12:59:36.223 | INFO     | src.competition_api:startup_event:113 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 12:59:36.224 | INFO     | src.competition_api:startup_event:118 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 12:59:37.827 | INFO     | src.competition_api:startup_event:124 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 13:00:07.920 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:00:10.885 | ERROR    | src.competition_api:get_trading_decision:269 - SYS-Error in trading_action:
+Traceback (most recent call last):
+  File "E:\Data Science Study\Project\Cognyx\src\competition_api.py", line 245, in get_trading_decision
+    agent.step(market_info=market_info, run_mode=RunMode.TEST, task_type=agent.task_type)
+  File "E:\Data Science Study\Project\Cognyx\src\agent.py", line 425, in step
+    queried_memories = self._query_memories(market_info, symbols, run_mode)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Data Science Study\Project\Cognyx\src\agent.py", line 184, in _query_memories
+    resp = self.memory_db.query(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Data Science Study\Project\Cognyx\src\memory_db.py", line 234, in query
+    res = self.collection.query(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\models\Collection.py", line 345, in query
+    query_results = self._client._query(
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\api\segment.py", line 683, in _query
+    records = metadata_reader.get_metadata(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\metadata\sqlite.py", line 214, in get_metadata
+    return list(self._records(cur, q))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\metadata\sqlite.py", line 229, in _records
+    yield self._record(list(group))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\telemetry\opentelemetry\__init__.py", line 127, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\metadata\sqlite.py", line 253, in _record
+    seq_id=_decode_seq_id(seq_id),
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\harsh\AppData\Local\Programs\Python\Python312\Lib\site-packages\chromadb\segment\impl\metadata\sqlite.py", line 640, in _decode_seq_id
+    if len(seq_id_bytes) == 8:
+       ^^^^^^^^^^^^^^^^^
+TypeError: object of type 'int' has no len()
+
+2026-11-06 13:01:06.401 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:01:06.401 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:01:06.401 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:01:06.402 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:01:24.160 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:01:24.161 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:01:24.161 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:01:24.161 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:01:24.161 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:01:24.161 | INFO     | src.competition_api:startup_event:113 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 13:01:24.161 | INFO     | src.competition_api:startup_event:118 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 13:01:24.839 | INFO     | src.competition_api:startup_event:124 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 13:08:35.257 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:08:35.258 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:08:35.258 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:08:35.258 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:08:44.432 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:08:44.433 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:08:44.433 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:08:44.433 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:08:44.434 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:08:44.434 | INFO     | src.competition_api:startup_event:113 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 13:08:44.434 | INFO     | src.competition_api:startup_event:118 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 13:08:45.028 | INFO     | src.competition_api:startup_event:124 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 13:10:49.450 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:10:49.686 | ERROR    | src.competition_api:get_trading_decision:268 - SYS-Error in trading_action: 'dict' object has no attribute 'dimensionality'
+2026-11-06 13:12:32.530 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:12:32.611 | ERROR    | src.competition_api:get_trading_decision:268 - SYS-Error in trading_action: 'dict' object has no attribute 'dimensionality'
+2026-11-06 13:18:15.946 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:18:15.947 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:18:15.947 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:18:15.947 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:18:21.157 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:18:21.158 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:18:21.158 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:18:21.158 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:18:21.158 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:18:21.159 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:18:21.350 | ERROR    | src.competition_api:get_trading_decision:268 - SYS-Error in trading_action: PersistentData.__init__() missing 1 required positional argument: 'max_seq_id'
+2026-11-06 13:19:47.849 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:19:47.849 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:19:47.850 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:19:47.850 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:19:52.843 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:19:52.843 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:19:52.844 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:19:52.844 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:19:52.844 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:19:52.846 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:19:53.521 | ERROR    | src.competition_api:get_trading_decision:268 - SYS-Error in trading_action: object of type 'int' has no len()
+2026-11-06 13:20:28.589 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:20:28.590 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:20:28.590 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:20:28.590 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:20:33.532 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:20:33.533 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:20:33.534 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:20:33.534 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:20:33.534 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:20:33.536 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:20:34.350 | INFO     | src.agent:_multi_assets_trade_action:207 - 
+🚀 STARTING MULTI-ASSET TRADING STEP
+2026-11-06 13:20:34.351 | INFO     | src.agent:_multi_assets_trade_action:277 - 📤 PROMPTS GENERATED
+2026-11-06 13:20:34.351 | INFO     | src.agent:_multi_assets_trade_action:309 - 📤 SENDING PROMPT FOR TSLA (Length: 9079)
+2026-11-06 13:20:34.351 | INFO     | src.agent:_multi_assets_trade_action:310 - DEBUG-PROMPT-SNAPSHOT: ### YOUR ROLE:
+You are a skeptical Senior Equity Analyst specializing in Tesla. Focus on unit-delivery variance, margin compression, and FSD monetization. Prioritize immediate execution and competitiv...
+2026-11-06 13:21:31.208 | INFO     | src.agent:_multi_assets_trade_action:317 - 📥 RESPONSE [TSLA]: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manager specializing in Tesla. I need to analyze the provided information and output a JSON with a BUY or SELL decision (HOLD is prohibited).
+
+ Let me analyze the inputs:
+
+ 1. **Current Date**: 2025-01-15 (Wednesday)
+ 2. **Current Price**: $250.50
+ 3. **Historical Prices**: $248.00 (last 10 days) - so price has gone up slightly from $248 to $250.50, indicating bullish momentum
+ 4. **Short-term (TODAY'S CRITICAL NEWS)**: This is confusing. The text mentions "2025-10-02" and "2025-10-22" and "2026-01-29" dates, but the current date is stated as 2025-01-15. This seems like a data inconsistency or the news is from the future relative to the "current date" but the prompt says "TODAY'S CRITICAL NEWS" contains items dated 2025-10-02. This is contradictory.
+
+ Wait, looking carefully:
+ - "The current date is 2025-01-15"
+ - But the news mentions "2025-10-02", "2025-10-22", "2025-10-23", "2026-01-29"
+
+ This appears to be a test with mixed/simulated data. The prompt says "Short-term (TODAY'S CRITICAL NEWS)" but then lists news from October 2025 and January 2026, which would be in the future relative to Jan 15, 2025.
+
+ However, the instructions say: "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block."
+
+ So I must treat the content in that block as today's news, regardless of the date inconsistencies. The block contains:
+ - Q3 EV delivery results (strong/blowout, ~497,099 units)
+ - Shift in policy timing (expiration of US federal tax credit $7,500)
+ - Mixed signals: strong deliveries but margin compression (37% drop in net income, EPS $0.50 vs $0.72 prior year, below estimates)
+ - Q4 delivery expectations mentioned in other sections (440,900 expected, down 11% YoY)
+
+ But wait, the "Short-term (TODAY'S CRITICAL NEWS)" specifically mentions:
+ - "250. Across the set of TSLA-related items dated 2025-10-02..." - strong Q3 deliveries, tax credit expiration
+ - "615. Comprehensive summary..." - mentions Q4 deliveries expected ~440,900 (down 11%), 2026 pivotal for autonomous
+ - "330. On October 22, 2025..." - Q3 results: strong revenue/deliveries but profits down 37%, EPS $0.50 vs $0.72
+
+ So the "today's news" is actually a mix of Q3 2025 results (which would be reported in October 2025) and forward-looking Q4 2025 data. But since the prompt says current date is 2025-01-15, this is temporally inconsistent. However, I must follow the instruction to use the "Short-term (TODAY'S CRITICAL NEWS)" block as the primary catalyst source.
+
+ Key elements from the news block:
+ 1. **Q3 Deliveries**: Record/blowout (~497k units), beat estimates - POSITIVE
+ 2. **Tax Credit Expiration**: $7,500 US federal tax credit expiring, causing demand pull-forward - POSITIVE for Q3, but NEGATIVE for future quarters (Q4 expected down 11%)
+ 3. **Margin Compression**: Net income down 37% YoY, EPS $0.50 vs $0.72 expected $0.56 - NEGATIVE
+ 4. **Q4 Outlook**: Expected deliveries ~440,900, down 11% YoY, Tesla internal estimate down 15% - NEGATIVE
+ 5. **FSD/Robotaxi**: 2026 pivotal year for autonomous initiatives - POSITIVE long-term but not immediate
+
+ The prompt asks me to focus on:
+ - Unit-delivery variance
+ - Margin compression
+ - FSD monetization
+ - Immediate execution and competitive threats
+
+ TIER Classification:
+ - TIER 1 (Structural): Unit-delivery misses/beats, Margin pivots, Structural regulatory shifts
+ - The tax credit expiration is a structural regulatory shift
+ - Q3 delivery beat is Tier 1
+ - Margin compression (37% net income drop) is Tier 1
+ - Q4 delivery decline expectation is Tier 1
+
+ Bull/Bear Tension:
+ - Bull: Record Q3 deliveries (497k), revenue beat, tax credit pull-forward
+ - Bear: Margin compression (37% profit drop), Q4 delivery cliff expected (-11% to -15%), tax credit expiration removes future demand
+
+ The prompt says: "If news is mixed, pivot to the catalyst with the higher 'Cumulative Cash Flow' impact."
+
+ Cumulative Cash Flow impact:
+ - Q3 delivery beat: One-time pull-forward of demand (positive cash flow now, negative later)
+ - Margin compression: Ongoing profitability issue (negative cash flow trend)
+ - Q4 delivery decline: Future revenue decline (negative cash flow)
+ - Tax credit expiration: Structural demand destruction for future quarters (negative long-term cash flow)
+
+ However, the "today's news" seems to be the Q3 earnings report (dated Oct 22, 2025 in the text) which shows:
+ - Revenue beat (record)
+ - Delivery beat (record)
+ - But profit miss (37% down, EPS miss)
+
+ In equity markets, when deliveries beat but margins compress significantly, and there's a known demand cliff ahead (tax credit expiration + Q4 guide down), the structural driver is usually the margin compression and forward guidance, not the backward-looking delivery beat.
+
+ But wait, the prompt says "Short-term (TODAY'S CRITICAL NEWS)" includes the Q3 delivery blowout AND the tax credit expiration AND the Q4 delivery concerns.
+
+ Let me re-read carefully:
+ - "250. Across the set of TSLA-related items dated 2025-10-02..." - Q3 deliveries strong, tax credit expiration
+ - "615. Comprehensive summary..." - Q4 deliveries expected 440,900 (down 11%), 2026 pivotal for autonomous
+ - "330. On October 22, 2025..." - Q3 results: revenue up, deliveries up, but profit down 37%, EPS $0.50 vs $0.72
+
+ So the "today's news" is essentially the Q3 2025 earnings report (which in reality would be Oct 2025, but here it's "today" Jan 15, 2025 - ignore the date inconsistency).
+
+ The key tension:
+ - Deliveries: Record beat (497k vs expectations)
+ - Margins: Severe compression (net income -37%, EPS miss)
+ - Forward look: Q4 deliveries expected to drop 11-15% due to tax credit expiration
+
+ As a skeptical analyst focusing on "unit-delivery variance, margin compression, and FSD monetization" and "immediate execution", I should weigh:
+ 1. The Q3 delivery beat is backward-looking and driven by tax credit pull-forward (unsustainable)
+ 2. Margin compression is structural and concerning (37% drop)
+ 3. Q4 delivery cliff is the immediate forward-looking catalyst (Tier 1 structural)
+
+ The prompt says: "Prioritize immediate execution and competitive threats over historical narratives."
+
+ So the Q4 delivery decline (440,900 vs prior year, down 11-15%) is the immediate execution concern. Combined with margin compression, this suggests SELL.
+
+ However, the momentum is bullish (price up from $248 to $250.50).
+
+ But the mandate says: "High Magnitude Catalysts (Tier 1) can override momentum filters"
+
+ The Q4 delivery guidance/miss expectation and margin compression are Tier 1.
+
+ Catalyst Magnitude: The Q3 report with margin compression and Q4 delivery cliff is a 4 or 5/5 magnitude event.
+
+ Expectation Variance: The news is mixed - deliveries beat (positive surprise) but margins missed (negative surprise) and Q4 guide is weak (negative). Relative to the 10-day price trend (bullish, $248→$250.50), the margin compression and Q4 cliff represent a negative surprise/trend reversal risk.
+
+ Wait, the price is $250.50 vs $248 historical, so it's up slightly. But the news (if it's Q3 earnings) shows margin compression. If the market hasn't fully priced the margin compression and Q4 cliff, this could be a negative surprise.
+
+ Actually, looking at the text: "Business Insider echoed the beat on Q3 vehicle deliveries, describing a beat versus Wall Street estimates and noting the stock’s initial reaction as investors weighed the implications of the tax-credit expiration."
+
+ And: "fueling a mixed-to-cautious sentiment as investors prepared for the Elon Musk-led discussion later in the day."
+
+ So the market reaction was mixed-to-cautious.
+
+ Given my role as a skeptical analyst prioritizing margin compression and immediate execution (Q4 delivery cliff), and the fact that the tax credit expiration creates a structural demand headwind, I should lean SELL.
+
+ But let me consider the FSD angle: "2026 as a pivotal year for its autonomous initiatives" - this is long-term, not immediate. The prompt says prioritize immediate execution.
+
+ Also, "competitive threats" - the text mentions "competitive landscape in the evolving EV market" and "risks from slowing deliveries and rising competition."
+
+ So the dominant structural driver appears to be:
+ - Tier 1
+2026-11-06 13:21:31.210 | INFO     | src.agent:_multi_assets_trade_action:374 - 
+📊 FINAL ACTIONS TAKEN
+2026-11-06 13:21:31.210 | INFO     | src.agent:_multi_assets_trade_action:376 -   TSLA: SELL
+2026-11-06 13:21:31.210 | INFO     | src.agent:_store_reflections:404 - 🧠 STORING REFLECTION for TSLA: Decision: SELL | Reasoning: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manag...
+2026-11-06 13:21:32.112 | INFO     | src.agent:_multi_assets_trade_action:394 - ✅ STEP COMPLETED
+2026-11-06 13:21:32.112 | INFO     | src.competition_api:get_trading_decision:258 - SYS-Decision for TSLA: SELL
+2026-11-06 13:23:31.111 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:23:31.111 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:23:31.112 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:23:31.112 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:23:35.842 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:23:35.842 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:23:35.843 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:23:35.843 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:23:35.843 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:23:52.621 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:23:52.621 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:23:52.622 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:23:52.622 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:23:57.259 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:23:57.260 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:23:57.260 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:23:57.260 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:23:57.260 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:23:57.261 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:23:57.943 | INFO     | src.agent:_multi_assets_trade_action:207 - 
+🚀 STARTING MULTI-ASSET TRADING STEP
+2026-11-06 13:23:57.944 | INFO     | src.agent:_multi_assets_trade_action:277 - 📤 PROMPTS GENERATED
+2026-11-06 13:23:57.944 | INFO     | src.agent:_multi_assets_trade_action:309 - 📤 SENDING PROMPT FOR TSLA (Length: 8726)
+2026-11-06 13:23:57.944 | INFO     | src.agent:_multi_assets_trade_action:310 - DEBUG-PROMPT-SNAPSHOT: ### YOUR ROLE:
+You are a skeptical Senior Equity Analyst specializing in Tesla. Focus on unit-delivery variance, margin compression, and FSD monetization. Prioritize immediate execution and competitiv...
+2026-11-06 13:24:50.021 | INFO     | src.agent:_multi_assets_trade_action:317 - 📥 RESPONSE [TSLA]: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manager specializing in Tesla. I need to analyze the provided news and make a BUY or SELL decision (HOLD is prohibited).
+
+Key constraints:
+- Current date: 2025-01-15 (Wednesday)
+- Current price: $245.50
+- Historical prices (last 10 days): $240.00 (so price has risen from $240 to $245.50, about +2.3%)
+- Must choose BUY or SELL only
+- Output must be valid JSON only
+- No conversational preamble
+
+Analyzing the news provided:
+
+1. **Short-term (TODAY'S CRITICAL NEWS)** - This is labeled as "TODAY'S CRITICAL NEWS" but the dates in the text are confusing:
+   - Item 330: Dated October 22, 2025 - Q3 results showing strong revenue/deliveries but profit decline (37% YoY drop in net income, EPS $0.50 vs $0.72 prior year)
+   - Item 250: Dated 2025-10-02 - Q3 EV delivery results strong, tax credit expiration driving demand
+   - Item 619: Dated 2026-01-02 - Q4 deliveries disappointing (418,227 vs 441,000 expected), 15.6% YoY decline, stock fell 2.5%
+
+Wait, there's a date inconsistency. The current date is stated as 2025-01-15, but the news items reference dates in October 2025 and January 2026. This seems like the news is from the future relative to the "current date" or the current date is wrong. But I must work with what's given.
+
+Actually, looking carefully:
+- "The current date is 2025-01-15"
+- But news item 619 is dated "2026-01-02" which is in the future relative to 2025-01-15
+- News item 330 is dated "October 22, 2025" which is also in the future
+
+This appears to be a test scenario where the "current date" might be a typo or the news is from a simulated future. However, the instructions say "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block."
+
+The "Short-term (TODAY'S CRITICAL NEWS)" block contains:
+- Item 330 (Oct 22, 2025): Q3 results - mixed (strong revenue/deliveries, weak profits/margins)
+- Item 250 (Oct 2, 2025): Q3 deliveries strong, tax credit expiration
+- Item 619 (Jan 2, 2026): Q4 deliveries miss (418k vs 441k expected), 15.6% YoY decline
+
+But wait, if today is 2025-01-15, then news from Oct 2025 and Jan 2026 hasn't happened yet. This is confusing.
+
+Let me re-read carefully. The user says:
+"The current date is 2025-01-15 (Today: Wednesday, Tomorrow: Thursday). Here are the observed financial market facts:"
+
+Then under "Short-term (TODAY'S CRITICAL NEWS):" it lists items with dates like "October 22, 2025", "2025-10-02", "2026-01-02".
+
+This is contradictory. However, looking at the content, item 619 mentions "On 2026-01-02" and talks about Q4 deliveries and "2025 results". If today is 2025-01-15, then Q4 2025 hasn't happened yet.
+
+But item 619 says "Tesla Q4 deliveries fall short of expectations" and mentions "2025 results" and "downward trajectory in 2025". This suggests the news is actually from January 2026, not January 2025.
+
+Given the instruction "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block", I should treat the content of that block as the current news, regardless of the date labels. The most recent and impactful news in that block appears to be item 619 about Q4 deliveries missing expectations (418,227 vs 441,000 expected, 15.6% YoY decline).
+
+However, there's also item 330 about Q3 results showing profit decline.
+
+But item 619 is dated 2026-01-02, which would be the most recent if we ignore the "current date" of 2025-01-15. Actually, if today is 2025-01-15, then 2026-01-02 is in the future. But the news block is labeled "TODAY'S CRITICAL NEWS", so I should treat these as today's news items.
+
+Wait, looking at the structure:
+- "Short-term (TODAY'S CRITICAL NEWS):" followed by numbered items 330, 250, 619.
+- These appear to be news items from different dates but presented as the current news feed.
+
+Given the role instructions: "Focus on unit-delivery variance, margin compression, and FSD monetization. Prioritize immediate execution and competitive threats over historical narratives."
+
+And: "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block."
+
+The most significant catalyst in that block appears to be the Q4 delivery miss (item 619): 418,227 vehicles vs ~441,000 expected, 15.6% YoY decline. This is a TIER 1 (Structural) catalyst - unit-delivery miss.
+
+Also mentioned: BYD's rising position (competitive threat - TIER 2), energy storage growth, autonomy potential.
+
+The Q3 news (item 330) shows margin compression (37% net income drop, EPS miss) - also TIER 1.
+
+But the Q4 delivery miss is more recent (Jan 2, 2026 vs Oct 22, 2025) and represents a trend reversal - deliveries declining YoY after strong Q3.
+
+Price context: Current price $245.50, historical $240.00 (last 10 days). So price is up ~2.3% over 10 days.
+
+Expectation Variance: The Q4 delivery miss (418k vs 441k expected) is a negative surprise. The stock fell 2.5% on that news according to item 619. But current price is $245.50 vs $240 historical, so maybe it recovered or the historical is from before.
+
+Wait, if the Q4 news is from Jan 2, 2026, and today is Jan 15, 2025, that doesn't make sense. But if we assume the "current date" is actually 2026-01-15 (typo in prompt?), then:
+- Current date: 2026-01-15
+- News from 2026-01-02 (Q4 deliveries miss) is recent (13 days ago)
+- Price $245.50 vs $240 (10 days ago) - slight uptrend
+
+But the prompt clearly says 2025-01-15. However, the news mentions "2026-01-02" and "2025 results". This is likely a scenario where the dates are mixed up, but I must work with the content.
+
+Given the instruction to prioritize "unit-delivery variance" and the Q4 delivery miss is the most concrete negative catalyst (418k vs 441k expected, 15.6% YoY decline), and it's TIER 1 Structural, this should drive the decision.
+
+Also, margin compression from Q3 (37% net income drop) supports a SELL thesis.
+
+Competitive threat from BYD mentioned in item 619.
+
+The "mixed signals" instruction says: "If news is mixed, pivot to the catalyst with the higher 'Cumulative Cash Flow' impact." Delivery misses directly impact cash flow and revenue recognition. Margin compression impacts profitability. Both are negative.
+
+The Q4 delivery miss is a clear negative surprise (Expectation Variance: Negative Surprise).
+
+Magnitude: 5/5 (needle-mover, Q4 deliveries are critical).
+
+Tier: TIER 1 (Structural) - unit-delivery miss.
+
+Decision: SELL.
+
+Reasoning: Q4 deliveries missed expectations by ~5% (418k vs 441k), representing a 15.6% YoY decline, signaling demand destruction post-tax-credit expiration and competitive pressure from BYD. Combined with Q3 margin compression (37% net income decline), the structural cash flow trajectory is deteriorating despite top-line noise.
+
+Conviction: High.
+
+Wait, but I need to check if there's any positive catalyst. Item 330 mentions strong Q3 revenue and deliveries driven by tax credit rush. But that's old news (Oct 2025). Item 619 is the most recent (Jan 2026) and shows the hangover - deliveries falling after the tax credit expired.
+
+Also, the prompt mentions "FSD monetization" as a focus area, but I don't see specific FSD news in the provided text, except item 619 mentions "potential of autonomy" as a longer-term theme, but the immediate news is the delivery miss.
+
+Given the strict mandate to choose BUY or SELL, and the dominant structural driver is the Q4 delivery miss (TIER 1, Magnitude 5, Negative Surprise), the decision should be SELL.
+
+Let me verify the JSON format required:
+{
+  "investment_decision": "BUY/SELL",
+  "reasoning": "[TIER X] Magnitude: [X/5
+2026-11-06 13:24:50.023 | INFO     | src.agent:_multi_assets_trade_action:374 - 
+📊 FINAL ACTIONS TAKEN
+2026-11-06 13:24:50.023 | INFO     | src.agent:_multi_assets_trade_action:376 -   TSLA: SELL
+2026-11-06 13:24:50.023 | INFO     | src.agent:_store_reflections:404 - 🧠 STORING REFLECTION for TSLA: Decision: SELL | Reasoning: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manag...
+2026-11-06 13:24:50.548 | INFO     | src.agent:_multi_assets_trade_action:394 - ✅ STEP COMPLETED
+2026-11-06 13:24:50.549 | INFO     | src.competition_api:get_trading_decision:258 - SYS-Decision for TSLA: SELL
+2026-11-06 13:25:46.301 | INFO     | src.competition_api:init_agent:65 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 13:25:46.302 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 13:25:46.302 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 13:25:46.302 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 13:25:52.533 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 13:25:52.534 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 13:25:52.534 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 13:25:52.534 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 13:25:52.535 | INFO     | src.competition_api:init_agent:71 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 13:25:52.535 | INFO     | src.competition_api:startup_event:113 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 13:25:52.535 | INFO     | src.competition_api:startup_event:118 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 13:25:52.997 | INFO     | src.competition_api:startup_event:124 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 13:26:52.802 | INFO     | src.competition_api:get_trading_decision:244 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-06 13:26:54.000 | INFO     | src.agent:_multi_assets_trade_action:207 - 
+🚀 STARTING MULTI-ASSET TRADING STEP
+2026-11-06 13:26:54.000 | INFO     | src.agent:_multi_assets_trade_action:277 - 📤 PROMPTS GENERATED
+2026-11-06 13:26:54.001 | INFO     | src.agent:_multi_assets_trade_action:309 - 📤 SENDING PROMPT FOR TSLA (Length: 8726)
+2026-11-06 13:26:54.001 | INFO     | src.agent:_multi_assets_trade_action:310 - DEBUG-PROMPT-SNAPSHOT: ### YOUR ROLE:
+You are a skeptical Senior Equity Analyst specializing in Tesla. Focus on unit-delivery variance, margin compression, and FSD monetization. Prioritize immediate execution and competitiv...
+2026-11-06 13:27:26.806 | INFO     | src.agent:_multi_assets_trade_action:317 - 📥 RESPONSE [TSLA]: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manager specializing in Tesla. I need to analyze the provided news and make a BUY or SELL decision (HOLD is prohibited).
+
+Key constraints:
+- Current date: 2025-01-15 (Wednesday)
+- Current price: $245.50
+- Historical prices (last 10 days): $240.00, $238.50, $235.00 (showing an uptrend from $235 to $240 to $245.50)
+- Must choose BUY or SELL only
+- Output must be valid JSON only
+- No conversational preamble
+
+Analyzing the news:
+The "Short-term (TODAY'S CRITICAL NEWS)" section contains conflicting information with dates that don't match the current date (2025-01-15):
+- Item 330 mentions October 22, 2025 (future date relative to Jan 15, 2025? No, wait - the current date is 2025-01-15, but the news mentions October 22, 2025 and 2026-01-02. This seems like the news is from the future relative to the current date, or there's a date inconsistency in the prompt. Actually, looking carefully: "The current date is 2025-01-15" but the news mentions "On October 22, 2025" and "On 2026-01-02". This is confusing.
+
+Wait, let me re-read: "The current date is 2025-01-15 (Today: Wednesday, Tomorrow: Thursday)." But then the news items are dated 2025-10-22, 2025-10-02, 2026-01-02. These are all AFTER January 15, 2025. This appears to be a test scenario where the "current date" is set to Jan 15, 2025, but the news provided is from later dates (Oct 2025, Jan 2026). This is likely a simulation where I should treat the news as "today's critical news" regardless of the date inconsistency, or perhaps the dates in the news are typos and should be interpreted as recent.
+
+Actually, looking at the content:
+- Item 330: Q3 results (October 22, 2025) - revenue up, deliveries record, but profits down 37% YoY, EPS $0.50 vs $0.72 prior year, below estimates
+- Item 250: October 2, 2025 - strong Q3 deliveries, tax credit expiration
+- Item 619: January 2, 2026 - Q4 deliveries miss (418,227 vs 441,000 expected), 15.6% YoY decline, stock fell 2.5%
+- Item 335: SEC 10-Q Filing 2025-10-23 - Q3 filing showing revenue $25B (+15%), net income $2.5B (+10%) - this contradicts item 330 which said net income dropped 37%
+
+There's conflicting information:
+- Item 330 says Q3 net income dropped 37% YoY, EPS $0.50 vs $0.72
+- Item 335 says Q3 net income was $2.5B, up 10% YoY
+
+This is a "mixed signals" scenario as mentioned in the system prompt: "You treat 'mixed signals' as an opportunity to identify the dominant structural driver."
+
+The most recent news (chronologically) appears to be item 619 dated 2026-01-02, which discusses Q4 deliveries missing expectations (418,227 vs 441,000 expected), a 15.6% YoY decline, and the stock falling 2.5%. This is a negative catalyst.
+
+However, the prompt says "Short-term (TODAY'S CRITICAL NEWS)" and lists items 330, 250, 619. The dates are inconsistent with "today" being 2025-01-15, but I should treat these as the current news flow.
+
+Given the instruction: "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block."
+
+The most impactful recent news appears to be the Q4 delivery miss (item 619) - 418,227 vehicles vs ~441,000 expected, 15.6% YoY decline. This is a TIER 1 (Structural) catalyst - unit-delivery miss.
+
+But wait, there's also the Q3 results (items 330, 250, 335) showing mixed signals: strong revenue/deliveries but margin compression (37% net income drop in one report, but 10% increase in another - conflicting).
+
+Given the "skeptical Senior Equity Analyst" role focusing on "unit-delivery variance, margin compression, and FSD monetization" and prioritizing "immediate execution and competitive threats over historical narratives", the Q4 delivery miss (item 619) is the most critical structural negative: deliveries fell short of expectations by ~5%, YoY decline of 15.6%, and the stock already fell 2.5% on that news.
+
+However, the current price is $245.50 with recent prices $240, $238.50, $235 - showing an uptrend. If the Q4 miss news is "today's" news, the price should reflect it, but the price trend shows recovery. This suggests the market may have already priced in the Q4 miss, or the news is mixed.
+
+Wait, the prompt structure is confusing. Let me re-read carefully:
+
+"Short-term (TODAY'S CRITICAL NEWS):
+330. On October 22, 2025..."
+"250. Across the set of TSLA-related items dated 2025-10-02..."
+"619. On 2026-01-02..."
+
+These are labeled as "TODAY'S CRITICAL NEWS" but have different dates. This is likely a test where I need to synthesize the most recent and impactful information. The most recent date is 2026-01-02 (item 619), which is the Q4 delivery miss.
+
+But the current date is stated as 2025-01-15. This is a contradiction. However, the instruction says "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block." So I must use the content in that block, regardless of the date labels.
+
+Analyzing the content for dominant structural driver:
+1. Q3 results (Oct 2025): Revenue beat, record deliveries (~497k), but profit down 37% YoY, EPS miss ($0.50 vs $0.56 est). Margin compression.
+2. Q4 results (Jan 2026): Delivery miss (418k vs 441k expected), 15.6% YoY decline. This is a structural negative on unit deliveries.
+
+The Q4 delivery miss is TIER 1 (Structural) - unit-delivery miss. Magnitude 5 (needle-mover). It represents a negative surprise vs the trend (price was rising from $235 to $245.50, but deliveries missed).
+
+However, there's conflicting info: item 335 (SEC filing) says Q3 net income was up 10%, contradicting item 330's 37% drop. But item 619 (Q4 deliveries) is consistent across sources - a clear miss.
+
+Given the role emphasizes "unit-delivery variance" and "immediate execution", and the Q4 delivery miss is the most concrete structural negative (418k vs 441k expected, 15.6% YoY decline), this suggests SELL.
+
+But wait - the price trend is up ($235 → $240 → $245.50). If the Q4 miss is today's news, why is the price up? Maybe the market is looking past it, or the news is mixed (Q3 was strong on revenue).
+
+The prompt says: "If news is mixed, pivot to the catalyst with the higher 'Cumulative Cash Flow' impact."
+
+Q4 delivery miss = lower revenue, lower cash flow. Q3 margin compression = lower profitability. Both are negative for cash flow.
+
+But the Q4 delivery miss is more recent (Jan 2026 vs Oct 2025) and represents a continuing downward trajectory in 2025 (as stated in item 619: "part of a continuing downward trajectory in 2025").
+
+Also, competitive threats: item 619 mentions "BYD's rising position".
+
+Given:
+- TIER 1 catalyst: Q4 delivery miss (418,227 vs 441,000 expected, -15.6% YoY)
+- Magnitude: 5/5 (structural unit delivery miss)
+- Variance: Negative surprise vs the recent price uptrend ($235→$245.50)
+- The stock fell 2.5% on this news per item 619, but current price is $245.50 which is higher than the $240, $238.50, $235 trend... wait, the historical prices are "last 10 days": $240.00, $238.50, $235.00. Current is $245.50. So the price has risen recently despite the negative news? Or the news is not yet priced in?
+
+Actually, if today is Jan 15, 2025, and the news is from Oct 2025 and Jan 2026, this is temporally impossible. I think the dates in the news are meant to be interpreted as "recent" relative to the scenario, or the "current date" is a red herring. I should focus on the content.
+
+The most dominant structural driver appears to be the Q4 delivery miss combined with margin compression from Q3. Both point to deteriorating
+2026-11-06 13:27:26.812 | INFO     | src.agent:_multi_assets_trade_action:374 - 
+📊 FINAL ACTIONS TAKEN
+2026-11-06 13:27:26.813 | INFO     | src.agent:_multi_assets_trade_action:376 -   TSLA: SELL
+2026-11-06 13:27:26.813 | INFO     | src.agent:_store_reflections:404 - 🧠 STORING REFLECTION for TSLA: Decision: SELL | Reasoning: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manag...
+2026-11-06 13:27:27.634 | INFO     | src.agent:_multi_assets_trade_action:394 - ✅ STEP COMPLETED
+2026-11-06 13:27:27.635 | INFO     | src.competition_api:get_trading_decision:258 - SYS-Decision for TSLA: SELL
+2026-11-06 15:18:12.544 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-06 15:18:12.576 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-06 15:18:12.650 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-06 15:18:12.650 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-06 15:18:12.650 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-06 15:18:12.650 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-06 15:18:53.811 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-06 15:18:53.812 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-06 15:18:53.813 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-06 15:18:53.813 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-06 15:18:53.813 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-06 15:18:53.813 | INFO     | src.competition_api:startup_event:138 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-06 15:18:53.814 | INFO     | src.competition_api:startup_event:143 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-06 15:18:57.185 | INFO     | src.competition_api:startup_event:149 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-06 15:29:57.940 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-06 15:29:57.944 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-06 15:33:28.610 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-06 15:33:28.614 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-16 21:58:56.012 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-16 21:58:56.028 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-16 21:58:56.194 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-16 21:58:56.195 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-16 21:58:56.195 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-16 21:58:56.195 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-16 21:59:03.958 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-16 21:59:03.958 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-16 21:59:04.044 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-16 21:59:04.045 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-16 21:59:04.045 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-16 21:59:04.045 | INFO     | src.competition_api:startup_event:138 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-16 21:59:04.045 | INFO     | src.competition_api:startup_event:143 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-16 21:59:04.539 | INFO     | src.competition_api:startup_event:149 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-18 20:29:51.677 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 20:29:51.695 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 20:29:51.889 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 20:29:51.889 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 20:29:51.890 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 20:29:51.890 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 20:29:59.111 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 20:29:59.112 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 20:29:59.188 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 20:29:59.189 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 20:29:59.189 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 20:29:59.189 | INFO     | src.competition_api:startup_event:138 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-18 20:29:59.190 | INFO     | src.competition_api:startup_event:143 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-18 20:29:59.732 | INFO     | src.competition_api:startup_event:149 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-18 20:46:16.425 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 20:46:16.429 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 20:46:16.455 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 20:46:16.455 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 20:46:16.455 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 20:46:16.455 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 20:46:22.527 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 20:46:22.527 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 20:46:22.527 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 20:46:22.527 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 20:46:22.527 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 20:48:18.557 | INFO     | src.competition_api:get_trading_decision:273 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-18 20:48:21.694 | INFO     | src.agent:_multi_assets_trade_action:207 - 
+🚀 STARTING MULTI-ASSET TRADING STEP
+2026-11-18 20:48:21.695 | INFO     | src.agent:_multi_assets_trade_action:277 - 📤 PROMPTS GENERATED
+2026-11-18 20:48:21.695 | INFO     | src.agent:_multi_assets_trade_action:309 - 📤 SENDING PROMPT FOR TSLA (Length: 9079)
+2026-11-18 20:48:21.696 | INFO     | src.agent:_multi_assets_trade_action:310 - DEBUG-PROMPT-SNAPSHOT: ### YOUR ROLE:
+You are a skeptical Senior Equity Analyst specializing in Tesla. Focus on unit-delivery variance, margin compression, and FSD monetization. Prioritize immediate execution and competitiv...
+2026-11-18 20:50:48.590 | INFO     | src.agent:_multi_assets_trade_action:317 - 📥 RESPONSE [TSLA]: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manager specializing in Tesla (TSLA). I need to analyze the provided news and output a JSON with a BUY or SELL decision (HOLD is prohibited).
+
+Key constraints:
+- Current date: 2025-01-15 (Wednesday)
+- Current price: $244.12
+- Must choose BUY or SELL only
+- Output must be valid JSON only, no preamble
+- Must follow the output format provided
+
+Analyzing the news:
+The "Short-term (TODAY'S CRITICAL NEWS)" section contains conflicting information:
+1. Item 330 (dated Oct 22, 2025): Q3 results - strong revenue/deliveries (record ~497k units) driven by tax credit rush, but profits down 37% YoY, EPS $0.50 vs $0.72 prior year and below $0.56 estimate. Mixed-to-cautious sentiment.
+2. Item 250 (dated Oct 2, 2025): Strong Q3 delivery results, tax credit expiration impact.
+3. Item 266 (dated Oct 6, 2025): Teased announcement, stock momentum on AI/AMD news, record deliveries.
+
+Wait, there's a date inconsistency. The current date is stated as 2025-01-15, but the news items are dated October 2025 (Oct 2, Oct 6, Oct 22, Oct 23). This seems like the news is from the future relative to the "current date" or the current date is wrong. But I must work with what's given.
+
+Actually, looking carefully:
+- Current date: 2025-01-15
+- News items mention dates like "October 22, 2025", "2025-10-02", "2025-10-06", "2025-10-23", "2026-01-29"
+
+This is confusing. The "Short-term (TODAY'S CRITICAL NEWS)" block contains items dated in October 2025, which would be in the future relative to Jan 15, 2025. But the prompt says "Short-term (TODAY'S CRITICAL NEWS)" and then lists items with dates like "On October 22, 2025...".
+
+Wait, I think there's a typo in the prompt or the dates are meant to be interpreted as the news content regardless of the date labels. But the instruction says: "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block."
+
+So I should treat the content of that block as today's news, even if the dates inside say October. The block describes Q3 2025 results (which would be reported in October 2025), but the "current date" is Jan 15, 2025. This is contradictory.
+
+However, looking at the "Mid-term (Recent)" section: "[SEC 10-Q Filing - 2025-10-23]" - this is also October 2025.
+And "Long-term (Context)": "[SEC 10-K Filing - 2026-01-29]" - this is January 2026.
+
+So the timeline seems to be:
+- Current date: 2025-01-15
+- But news references future dates (Oct 2025, Jan 2026)
+
+This is likely a test scenario where I should focus on the content of the "Short-term (TODAY'S CRITICAL NEWS)" as the immediate catalyst, regardless of the date inconsistency. The prompt explicitly says to derive the catalyst from that block.
+
+Content analysis of Short-term news:
+- Q3 results: Record deliveries (~497k units), revenue beat, but net income down 37% YoY, EPS $0.50 vs $0.72 prior year, below estimates ($0.56). Margin compression.
+- Tax credit expiration driving demand pull-forward.
+- Mixed signals: strong top line, weak bottom line.
+
+As a skeptical Senior Equity Analyst focusing on unit-delivery variance, margin compression, and FSD monetization:
+- Unit deliveries: BEAT (record 497k) - positive
+- Margin compression: Net income down 37%, EPS miss - negative
+- The prompt says: "If news is mixed, pivot to the catalyst with the higher 'Cumulative Cash Flow' impact."
+
+Cumulative cash flow impact:
+- Revenue growth (top line) vs profit decline (bottom line). For a hedge fund, cash flow/profitability usually matters more than revenue, especially with margin compression. However, the delivery beat is significant for future quarters (pull-forward effect means Q4 might be weak, but Q3 was strong).
+
+But wait, the role says: "Focus on unit-delivery variance, margin compression, and FSD monetization. Prioritize immediate execution and competitive threats over historical narratives."
+
+The news shows:
+- Unit-delivery variance: Positive surprise (record deliveries, beat estimates)
+- Margin compression: Negative (37% drop in net income, EPS miss)
+- FSD monetization: Not mentioned in the short-term news.
+
+The "BULL/BEAR TENSION" rule says: "If news is mixed, pivot to the catalyst with the higher 'Cumulative Cash Flow' impact."
+
+Between record deliveries (revenue beat) and profit decline (margin compression), which has higher cumulative cash flow impact? Profit decline directly hits cash flow. Revenue beat with margin compression means less cash flow per unit. However, the delivery beat suggests strong demand and potential for future FSD monetization (more cars on road = more FSD potential).
+
+But the analyst is "skeptical" and focuses on "margin compression". The news explicitly states profits declined meaningfully, EPS below estimates. This is a negative surprise on the bottom line.
+
+However, the momentum is stated as "bullish" in the Momentum Dynamics section.
+
+Tier classification:
+- Unit-delivery beat: TIER 1 (Structural)
+- Margin compression: TIER 1 (Structural - margin pivots)
+
+Both are Tier 1. The news is mixed. I need to decide which dominates.
+
+The prompt says: "You treat 'mixed signals' as an opportunity to identify the dominant structural driver."
+
+Dominant structural driver: The tax credit expiration caused a demand pull-forward. This means Q3 deliveries were inflated by consumers rushing to buy before the credit expired. This is a one-time boost. The margin compression suggests pricing pressure or cost issues. The combination suggests that while units are up, profitability is down - a classic "growth at the expense of margin" scenario which is bearish for cash flow.
+
+However, the delivery beat is "record" and "blowout". In the EV space, volume matters for FSD data and energy business. But the immediate financial impact is negative on profits.
+
+Given the role emphasizes "margin compression" and "skeptical", and the EPS miss (50c vs 56c est, down from 72c), this is a negative surprise. The variance is negative relative to expectations on the bottom line, even if positive on top line.
+
+But the momentum is bullish. The rule says: "High Magnitude Catalysts (Tier 1) can override momentum filters". Both are Tier 1.
+
+Let's look at the "Mid-term" section: It mentions a 10-Q filing dated 2025-10-23 showing revenue $25B (+15%), net income $2.5B (+10% YoY). Wait, this contradicts the short-term news which says net income down 37%. The mid-term says net income up 10%. This is confusing.
+
+Actually, looking carefully:
+- Short-term (330): "37% year-over-year drop in net income", "EPS around $0.50", "versus 72 cents a year earlier"
+- Mid-term (335): "net income was reported at $2.5 billion, exhibiting a 10% increase compared to the same quarter of the previous year"
+
+These are contradictory. The short-term says down 37%, mid-term says up 10%. This might be a test of which source to trust. The instructions say: "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block." So I must use the short-term block, which says profits declined 37%.
+
+Also, the short-term block mentions "2025-10-02", "2025-10-06", "October 22, 2025" - these are all in the short-term block. The mid-term is separate.
+
+So for the catalyst, I use: Q3 results with record deliveries but 37% net income drop and EPS miss.
+
+Now, decision: BUY or SELL?
+
+Arguments for SELL:
+- Margin compression is severe (37% drop)
+- EPS miss ($0.50 vs $0.56 est)
+- Tax credit pull-forward means future quarters (Q4) will be weak
+- Skeptical analyst prioritizes margin compression
+- "Cumulative Cash Flow" impact of profit decline is negative
+
+Arguments for BUY:
+- Record deliveries (497k) show demand strength
+- Revenue beat
+- Bullish momentum
+- FSD monetization potential from larger fleet
+- Tax credit rush proves pricing power/demand elasticity
+
+The prompt says: "If news is mixed, pivot to the catalyst with the higher 'Cumulative Cash Flow' impact."
+
+Cumulative cash flow: Revenue is up but costs are up more (margin compression). Net income down 37% means cash flow is down significantly. The delivery beat is a volume metric, but if each unit generates less profit, total cash flow could be down. The news says net income down 37%, so cash flow is definitely down. Therefore, the margin compression has higher negative cumulative cash flow impact than the positive revenue impact.
+
+Also
+2026-11-18 20:50:48.597 | INFO     | src.agent:_multi_assets_trade_action:374 - 
+📊 FINAL ACTIONS TAKEN
+2026-11-18 20:50:48.598 | INFO     | src.agent:_multi_assets_trade_action:376 -   TSLA: BUY
+2026-11-18 20:50:48.598 | INFO     | src.agent:_store_reflections:404 - 🧠 STORING REFLECTION for TSLA: Decision: BUY | Reasoning: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manage...
+2026-11-18 20:50:49.165 | INFO     | src.agent:_multi_assets_trade_action:394 - ✅ STEP COMPLETED
+2026-11-18 20:50:49.167 | INFO     | src.competition_api:get_trading_decision:287 - SYS-Decision for TSLA: BUY
+2026-11-18 21:08:36.222 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 21:08:36.225 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 21:08:36.298 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 21:08:36.298 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 21:08:36.298 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 21:08:36.298 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 21:08:43.012 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 21:08:43.012 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 21:08:43.012 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 21:08:43.013 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 21:08:43.013 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 21:08:43.013 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-18 21:08:43.013 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-18 21:08:43.910 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-18 21:09:59.142 | INFO     | src.competition_api:get_trading_decision:274 - 🚀 Processing decision for TSLA | Date: 2025-01-15
+2026-11-18 21:09:59.830 | INFO     | src.agent:_multi_assets_trade_action:207 - 
+🚀 STARTING MULTI-ASSET TRADING STEP
+2026-11-18 21:09:59.831 | INFO     | src.agent:_multi_assets_trade_action:277 - 📤 PROMPTS GENERATED
+2026-11-18 21:09:59.831 | INFO     | src.agent:_multi_assets_trade_action:309 - 📤 SENDING PROMPT FOR TSLA (Length: 9079)
+2026-11-18 21:09:59.831 | INFO     | src.agent:_multi_assets_trade_action:310 - DEBUG-PROMPT-SNAPSHOT: ### YOUR ROLE:
+You are a skeptical Senior Equity Analyst specializing in Tesla. Focus on unit-delivery variance, margin compression, and FSD monetization. Prioritize immediate execution and competitiv...
+2026-11-18 21:14:10.491 | INFO     | src.agent:_multi_assets_trade_action:317 - 📥 RESPONSE [TSLA]: The user wants me to act as a High-Conviction Hedge Fund Portfolio Manager specializing in Tesla (TSLA). I need to analyze the provided news and make a BUY or SELL decision (HOLD is prohibited).
+
+Key constraints:
+- Current date: 2025-01-15 (Wednesday)
+- Current price: $244.12
+- Must choose BUY or SELL only
+- Output must be valid JSON only
+- No conversational preamble
+
+Analyzing the news provided:
+
+1. **Short-term (TODAY'S CRITICAL NEWS)** - This is dated October 22, 2025 (which is in the future relative to the current date of Jan 15, 2025? Wait, that seems inconsistent. Let me check... The user says "The current date is 2025-01-15" but the news is dated October 22, 2025, October 2, 2025, October 6, 2025, October 23, 2025, and even January 29, 2026. This appears to be a test scenario with mixed dates, but I should treat the "Short-term (TODAY'S CRITICAL NEWS)" as the most relevant despite the date confusion, or perhaps the dates in the news are typos and should be interpreted as recent. Actually, looking carefully, the user says "The current date is 2025-01-15" but then provides news from October 2025 and even 2026. This is likely a simulation where I should treat the "Short-term" block as the current catalyst regardless of the date labels, or perhaps the dates are meant to be 2024? No, the user explicitly says current date is 2025-01-15.
+
+Wait, looking at the news:
+- "On October 22, 2025..." - this is future relative to Jan 15, 2025
+- "2025-10-02", "2025-10-06", "2025-10-23", "2026-01-29"
+
+This is confusing. But the instructions say: "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block." So I must use the October 22, 2025 news as "today's" news despite the date inconsistency. Perhaps the "current date" is a red herring or the news dates are typos for 2024. But I should follow the instruction: use the Short-term block as the primary catalyst.
+
+Content of Short-term news (Oct 22, 2025):
+- Q3 results: Strong top-line (revenue beat, record deliveries ~497,099 units), but profits down 37% YoY, EPS ~$0.50 vs $0.72 prior year and below $0.56 estimate
+- Mixed picture: Revenue up, deliveries record (tax credit rush), but margins/profits compressed
+- "mixed-to-cautious sentiment"
+
+Mid-term news (Oct 23, 2025 - 10-Q):
+- Revenue ~$25B, +15% YoY
+- Net income $2.5B, +10% YoY (this contradicts the short-term news which said net income down 37%... wait, the short-term said "37% year-over-year drop in net income" but the mid-term 10-Q says "net income was reported at $2.5 billion, exhibiting a 10% increase". These are contradictory. The short-term news seems to be from earnings coverage (Oct 22) while the mid-term is the actual 10-Q filing (Oct 23). The 10-Q is more authoritative. But the short-term block is labeled "TODAY'S CRITICAL NEWS" so I should prioritize that per instructions, but note the contradiction.
+
+Actually, looking closely:
+- Short-term: "37% year-over-year drop in net income", "EPS around $0.50", "below prior-year levels"
+- Mid-term (10-Q): "net income was reported at $2.5 billion, exhibiting a 10% increase"
+
+These are clearly contradictory. The short-term news seems to describe a miss, while the 10-Q describes a beat. Given the instruction "Your primary 'Catalyst' MUST be derived from the 'Short-term (TODAY'S CRITICAL NEWS)' block", I must use the short-term narrative: Q3 revenue beat but profit miss (37% drop in net income, EPS $0.50 vs $0.72).
+
+But wait, the mid-term is labeled "Mid-term (Recent)" and includes a 10-Q from Oct 23, 2025. The long-term includes a 10-K from Jan 29, 2026. These dates are all after the "current date" of Jan 15, 2025. This is clearly a simulated environment where the dates in the news blocks don't align with the "current date" header. I should treat the "Short-term" block as the most immediate catalyst regardless of the date labels.
+
+So primary catalyst: Q3 earnings (Oct 22, 2025) - Revenue beat (record deliveries ~497k units driven by tax credit expiration rush) but Profit miss (net income down 37% YoY, EPS $0.50 vs $0.72 expected/prior, below $0.56 estimate). Mixed signals.
+
+Tier classification:
+- Unit deliveries: Record beat (Tier 1 - Structural)
+- Margin compression/Profit decline: 37% drop in net income (Tier 1 - Structural)
+- The tension: Deliveries up but margins down significantly.
+
+Per guidelines: "If news is mixed, pivot to the catalyst with the higher 'Cumulative Cash Flow' impact."
+- Deliveries beat = positive cash flow from volume
+- But 37% net income drop = negative cash flow impact, margin compression
+- Which has higher cumulative cash flow impact? A 37% drop in net income is severe. If net income was ~$4B prior year, now ~$2.5B (wait, the mid-term says $2.5B with 10% increase, but short-term says 37% drop... let's assume short-term is correct for this exercise: if prior year was say $4B, 37% drop = $2.5B... actually that would be a drop to $2.5B from $4B, which is a 37.5% drop. So maybe the numbers are consistent if prior year was ~$4B and current is $2.5B? No, 37% drop from $4B is $2.52B. But the mid-term says $2.5B is a 10% increase. So they are definitely contradictory. I must follow the instruction to use the Short-term block as primary.
+
+So: Net income down 37% YoY is a massive margin compression. This is a Tier 1 negative catalyst. The delivery beat is Tier 1 positive. But the profit miss is more concerning for a growth stock valued on future cash flows. Margin compression is a structural issue (Tier 1).
+
+Expectation Variance: The news is mixed. Revenue beat but profit missed. Relative to a bullish momentum (as stated: "The current market momentum for this asset is bullish"), a profit miss is a negative surprise (Variance: Negative Surprise on profitability despite positive surprise on volume).
+
+Magnitude: 5/5 - Q3 earnings with 37% net income decline is a needle-mover.
+
+Decision: SELL. Why? Because margin compression (37% net income drop) in a high-multiple stock like Tesla is a structural red flag. The delivery beat was driven by a one-time tax credit expiration (pull-forward demand), which is not sustainable. The "rush to lock in tax credits" means Q4 deliveries will likely be weak (demand pulled forward). Combined with margin compression, this is a classic "buy the rumor, sell the news" or rather "sell the tax-credit-rush peak." The structural driver is margin compression and demand pull-forward, which will hurt future quarters.
+
+Also, the prompt says: "You specialize in capturing Alpha by identifying significant Catalyst Magnitude and Expectation Variance. You treat 'mixed signals' as an opportunity to identify the dominant structural driver."
+
+Dominant structural driver: Margin compression (37% net income drop) + demand pull-forward (tax credit expiration) = future delivery cliff + margin pressure. This is bearish.
+
+Therefore: SELL.
+
+Conviction: High (because margin compression is structural and the delivery beat is non-recurring due to tax credit expiration).
+
+JSON format required:
+{
+  "investment_decision": "SELL",
+  "reasoning": "[TIER 1] Magnitude: [5/5] | Variance: [Negative Surprise vs Bullish Trend] | Catalyst: [Q3 profit collapse (-37% NI) amid tax-credit-driven delivery pull-forward signals structural margin compression and Q4 demand cliff] | Conviction: [High]."
+}
+
+Wait, I need to check the exact format requested:
+"reasoning": "[TIER X] Magnitude: [X/5] | Variance: [Surprise vs Trend] | Catalyst: [One-sentence impact rule] | Conviction: [High/Medium]."
+
+So:
+- TIER 1 (Structural - margin pivot/unit delivery)
+- Magnitude: 5/5
+- Variance: Negative Surprise (profit miss vs bullish momentum)
+- Catalyst: Q3 net income -37% YoY on tax-credit pull-forward deliveries signals unsustainable demand and margin compression
+- Conviction: High
+
+Let me refine the catalyst sentence to be punchy: "Q3 earnings reveal 37%
+2026-11-18 21:14:10.491 | INFO     | src.agent:_multi_assets_trade_action:374 - 
+📊 FINAL ACTIONS TAKEN
+2026-11-18 21:14:10.491 | INFO     | src.agent:_multi_assets_trade_action:376 -   TSLA: SELL
+2026-11-18 21:14:10.491 | INFO     | src.agent:_store_reflections:404 - 🧠 STORING REFLECTION for TSLA: Decision: SELL | Reasoning: [TIER 1] Magnitude: [5/5] | Variance: [Negative Surprise vs Bullish Tren...
+2026-11-18 21:14:10.864 | INFO     | src.agent:_multi_assets_trade_action:394 - ✅ STEP COMPLETED
+2026-11-18 21:14:10.865 | INFO     | src.competition_api:get_trading_decision:288 - SYS-Decision for TSLA: SELL
+2026-11-18 21:27:55.971 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 21:27:55.974 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 21:27:56.029 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 21:27:56.029 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 21:27:56.029 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 21:27:56.029 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 21:28:02.885 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 21:28:02.885 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 21:28:02.885 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 21:28:02.885 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 21:28:02.885 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 21:28:02.886 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-18 21:28:02.886 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-18 21:28:03.541 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-18 21:44:11.031 | WARNING  | src.web_api:get_memory_records:743 - Chroma query fallback: Expected where to have exactly one operator, got {'layer': 'query', 'symbol': 'BTC'}
+2026-11-18 22:17:11.050 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:17:11.055 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:17:11.061 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:17:11.061 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:17:11.061 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:17:11.061 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:17:19.365 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:17:19.365 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:17:19.365 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:17:19.365 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:17:19.366 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:17:49.183 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:17:49.187 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:17:49.194 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:17:49.195 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:17:49.195 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:17:49.196 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:17:56.300 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:17:56.300 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:17:56.301 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:17:56.301 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:17:56.301 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:20:09.190 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:20:09.194 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:20:09.200 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:20:09.200 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:20:09.200 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:20:09.200 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:20:16.828 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:20:16.828 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:20:16.828 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:20:16.828 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:20:16.828 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:20:46.302 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:20:46.306 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:20:46.313 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:20:46.314 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:20:46.314 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:20:46.314 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:20:53.249 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:20:53.249 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:20:53.249 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:20:53.249 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:20:53.249 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:24:23.006 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:24:23.011 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:24:23.022 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:24:23.022 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:24:23.022 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:24:23.022 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:24:30.380 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:24:30.380 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:24:30.381 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:24:30.381 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:24:30.381 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:40:20.077 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:40:20.080 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:40:20.366 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:40:20.367 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:40:20.368 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:40:20.368 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:40:29.505 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:40:29.506 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:40:29.554 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:40:29.555 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:40:29.555 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:40:29.556 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-18 22:40:29.557 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-18 22:40:30.102 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-18 22:46:54.887 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:46:54.890 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:46:54.971 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:46:54.971 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:46:54.971 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:46:54.971 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:47:02.102 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:47:02.102 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:47:02.103 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:47:02.103 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:47:02.103 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:47:02.103 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-18 22:47:02.103 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-18 22:47:02.650 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-18 22:49:05.692 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-18 22:49:05.696 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-18 22:49:05.765 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-18 22:49:05.765 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-18 22:49:05.765 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-18 22:49:05.765 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-18 22:49:13.798 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-18 22:49:13.798 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-18 22:49:13.799 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-18 22:49:13.799 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-18 22:49:13.800 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-18 22:49:13.800 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-18 22:49:13.800 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-18 22:49:14.278 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-18 22:49:55.871 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-18 22:53:35.812 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-18 22:53:58.141 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-18 22:54:24.238 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 09:50:04.878 | ERROR    | src.chat.endpoint.nim:__call__:188 - NVIDIA NIM Request Exception: Response ended prematurely
+2026-11-19 09:50:06.997 | ERROR    | src.chat.endpoint.nim:__call__:188 - NVIDIA NIM Request Exception: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError("HTTPSConnection(host='integrate.api.nvidia.com', port=443): Failed to resolve 'integrate.api.nvidia.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-19 09:50:08.009 | ERROR    | src.chat.endpoint.nim:__call__:188 - NVIDIA NIM Request Exception: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Max retries exceeded with url: /v1/chat/completions (Caused by NameResolutionError("HTTPSConnection(host='integrate.api.nvidia.com', port=443): Failed to resolve 'integrate.api.nvidia.com' ([Errno 11001] getaddrinfo failed)"))
+2026-11-19 10:36:20.791 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:18:37.304 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:19:24.643 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:19:48.881 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:20:12.663 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:21:09.896 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:21:31.109 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:21:58.505 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:22:29.592 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 11:23:27.552 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 11:23:27.558 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 11:23:27.972 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 11:23:27.973 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 11:23:27.973 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 11:23:27.974 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 11:23:35.323 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 11:23:35.324 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 11:23:35.353 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 11:23:35.354 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 11:23:35.354 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 11:23:35.355 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 11:23:35.355 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 11:23:35.834 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 11:23:52.957 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 11:23:52.961 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 11:23:53.090 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 11:23:53.091 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 11:23:53.091 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 11:23:53.092 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 11:24:00.036 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 11:24:00.036 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 11:24:00.036 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 11:24:00.037 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 11:24:00.037 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 11:24:00.038 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 11:24:00.038 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 11:24:00.545 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 11:24:33.514 | INFO     | src.web_api:event_generator:597 - NIM direct call fallback: 
+2026-11-19 12:02:55.733 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 12:02:55.738 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 12:02:55.902 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 12:02:55.902 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 12:02:55.903 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 12:02:55.903 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 12:03:02.574 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 12:03:02.575 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 12:03:02.575 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 12:03:02.575 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 12:03:02.575 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 12:03:02.576 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 12:03:02.576 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 12:03:03.123 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 12:03:19.855 | INFO     | src.auth_db:init_auth_db:42 - SYS-Auth SQLite database initialized at E:\Data Science Study\Project\Cognyx\data\users.db
+2026-11-19 12:03:20.334 | INFO     | src.auth_db:create_user:98 - Registered new user in SQLite: harsh@edgequant.ai (usr_102bf0b4b97c)
+2026-11-19 12:06:33.670 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 12:06:33.676 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 12:06:33.781 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 12:06:33.781 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 12:06:33.781 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 12:06:33.782 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 12:06:40.223 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 12:06:40.224 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 12:06:40.224 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 12:06:40.225 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 12:06:40.225 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 12:06:40.225 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 12:06:40.225 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 12:06:40.933 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 12:07:04.073 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 12:07:04.077 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 12:07:04.156 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 12:07:04.156 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 12:07:04.157 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 12:07:04.157 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 12:07:11.078 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 12:07:11.079 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 12:07:11.080 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 12:07:11.081 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 12:07:11.082 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 12:07:11.083 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 12:07:11.084 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 12:07:11.569 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 12:07:29.925 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 12:07:29.928 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 12:07:30.004 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 12:07:30.004 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 12:07:30.004 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 12:07:30.005 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 12:07:37.523 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 12:07:37.523 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 12:07:37.524 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 12:07:37.524 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 12:07:37.525 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 12:07:37.525 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 12:07:37.526 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 12:07:37.988 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 12:08:32.352 | INFO     | src.auth_db:init_auth_db:42 - SYS-Auth SQLite database initialized at E:\Data Science Study\Project\Cognyx\data\users.db
+2026-11-19 12:09:07.580 | INFO     | src.auth_db:create_user:98 - Registered new user in SQLite: harshpatel080503@gmail.com (usr_048f4630cdf3)
+2026-11-19 13:44:41.349 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 13:44:41.351 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 13:44:41.459 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 13:44:41.459 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 13:44:41.459 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 13:44:41.459 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 13:44:48.322 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 13:44:48.322 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 13:44:48.323 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 13:44:48.323 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 13:44:48.323 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 13:44:48.323 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 13:44:48.323 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 13:44:48.814 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 13:45:14.003 | INFO     | src.auth_db:init_auth_db:42 - SYS-Auth SQLite database initialized at E:\Data Science Study\Project\Cognyx\data\users.db
+2026-11-19 13:45:44.607 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-19 13:46:26.544 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-19 13:46:52.888 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-19 15:38:05.613 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-19 15:38:05.616 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-19 15:38:05.669 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-19 15:38:05.669 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-19 15:38:05.669 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-19 15:38:05.669 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-19 15:38:11.480 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-19 15:38:11.480 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-19 15:38:11.480 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-19 15:38:11.480 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-19 15:38:11.481 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-19 15:38:11.481 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-19 15:38:11.481 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-19 15:38:11.924 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-19 15:38:19.686 | INFO     | src.auth_db:init_auth_db:42 - SYS-Auth SQLite database initialized at E:\Data Science Study\Project\Cognyx\data\users.db
+2026-11-19 18:14:09.369 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-20 09:04:26.137 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-20 09:04:26.169 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-20 09:04:26.400 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-20 09:04:26.400 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-20 09:04:26.401 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-20 09:04:26.401 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-20 09:04:34.362 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-20 09:04:34.362 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-20 09:04:34.363 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-20 09:04:34.363 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-20 09:04:34.364 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-20 09:04:34.364 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-20 09:04:34.365 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-20 09:04:35.121 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-20 09:04:40.133 | INFO     | src.auth_db:init_auth_db:42 - SYS-Auth SQLite database initialized at E:\Data Science Study\Project\Cognyx\data\users.db
+2026-11-20 09:06:45.778 | INFO     | src.competition_api:<module>:38 - SYS-Attached EdgeQuant Web API Router (/api/v1)
+2026-11-20 09:06:45.783 | INFO     | src.competition_api:<module>:49 - SYS-Mounted EdgeQuant Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-20 09:06:45.872 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-20 09:06:45.872 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-20 09:06:45.873 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-20 09:06:45.873 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-20 09:06:54.742 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-20 09:06:54.742 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-20 09:06:54.763 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-20 09:06:54.763 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-20 09:06:54.763 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-20 09:06:54.764 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-20 09:06:54.764 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-20 09:06:55.304 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-20 09:06:57.240 | INFO     | src.auth_db:init_auth_db:42 - SYS-Auth SQLite database initialized at E:\Data Science Study\Project\Cognyx\data\users.db
+2026-11-20 09:15:29.749 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-20 09:15:49.766 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-20 09:16:11.162 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-20 09:19:28.030 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 
+2026-11-20 09:41:35.491 | ERROR    | src.chat.endpoint.nim:__call__:188 - NVIDIA NIM Request Exception: HTTPSConnectionPool(host='integrate.api.nvidia.com', port=443): Read timed out.
+2026-11-20 10:06:03.720 | INFO     | src.competition_api:<module>:38 - SYS-Attached Cognyx Web API Router (/api/v1)
+2026-11-20 10:06:03.729 | INFO     | src.competition_api:<module>:49 - SYS-Mounted Cognyx Static Assets from E:\Data Science Study\Project\Cognyx\web\dist\assets
+2026-11-20 10:06:04.139 | INFO     | src.competition_api:init_agent:90 - SYS-Loading agent from checkpoint: outputs\warmup\agent
+2026-11-20 10:06:04.139 | INFO     | src.agent:__init__:43 - SYS-Initializing FinMemAgent
+2026-11-20 10:06:04.144 | INFO     | src.memory_db:__init__:136 - SYS-Initializing MemoryDB (Chroma)
+2026-11-20 10:06:04.144 | INFO     | src.embedding:__init__:31 - EMB-Loading local embedding model: BAAI/bge-small-en-v1.5
+2026-11-20 10:06:13.989 | INFO     | src.chat:get_chat_model:129 - SYS-Chat model is using NVIDIA NIM API engine (nim)
+2026-11-20 10:06:13.989 | INFO     | src.chat.endpoint.nim:__init__:50 - NVIDIA NIM Chat Endpoint initialized: model=mistralai/mistral-large-4-1t-a52b, endpoint=https://integrate.api.nvidia.com/v1/chat/completions
+2026-11-20 10:06:14.014 | INFO     | src.agent:load_checkpoint:493 - 🔥 Creating FRESH portfolio for TEST (not loading warmup P&L)
+2026-11-20 10:06:14.014 | INFO     | src.agent:load_checkpoint:501 - ✅ Full Agent state restored from outputs\warmup\agent
+2026-11-20 10:06:14.014 | INFO     | src.competition_api:init_agent:96 - SYS-Agent loaded successfully from checkpoint.
+2026-11-20 10:06:14.014 | INFO     | src.competition_api:startup_event:139 - 🔑 [NVIDIA NIM] NVIDIA_API_KEY detected.
+2026-11-20 10:06:14.014 | INFO     | src.competition_api:startup_event:144 - SYS-Checking connectivity to NVIDIA NIM endpoint (https://integrate.api.nvidia.com/v1/chat/completions)...
+2026-11-20 10:06:15.685 | INFO     | src.competition_api:startup_event:150 - SYS-NVIDIA NIM endpoint is REACHABLE (status: 200).
+2026-11-20 10:06:28.999 | INFO     | src.auth_db:init_auth_db:42 - SYS-Auth SQLite database initialized at E:\Data Science Study\Project\Cognyx\data\users.db
+2026-11-20 10:06:29.296 | INFO     | src.auth_db:create_user:98 - Registered new user in SQLite: urvikawa2004@gmail.com (usr_0bee8bda9a93)
+2026-11-20 10:07:34.804 | INFO     | src.web_api:event_generator:670 - NIM direct call fallback: 

@@ -1,0 +1,724 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-body: #F8FAFC;
+    --text-body: #0F172A;
+  }
+
+  .dark {
+    --bg-body: #090D12;
+    --text-body: #E2E8F0;
+  }
+
+  body {
+    background-color: #090D12;
+    color: #E2E8F0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow-x: hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  html:not(.dark) body {
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+}
+
+/* ==========================================================================
+   COGNYX LIGHT MODE PALETTE - INSTITUTIONAL QUANT TERMINAL THEME
+   (Strictly scoped to html:not(.dark) so dark mode remains 100% untouched)
+   ========================================================================== */
+
+html:not(.dark) {
+  color-scheme: light;
+}
+
+/* Base Surfaces & Backgrounds */
+html:not(.dark) .bg-\[\#090D12\],
+html:not(.dark) .bg-\[\#090D12\]\/90,
+html:not(.dark) .bg-\[\#090D12\]\/95 {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) aside.bg-\[\#090D12\],
+html:not(.dark) aside {
+  background-color: #FFFFFF !important;
+  border-right-color: #E2E8F0 !important;
+}
+
+html:not(.dark) header.bg-\[\#090D12\]\/90,
+html:not(.dark) nav.bg-\[\#090D12\]\/90,
+html:not(.dark) header,
+html:not(.dark) nav {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-bottom-color: #E2E8F0 !important;
+}
+
+html:not(.dark) footer.bg-\[\#090D12\],
+html:not(.dark) footer {
+  background-color: #FFFFFF !important;
+  border-top-color: #E2E8F0 !important;
+}
+
+/* Panel & Card Surfaces (Clean elevated pure white surfaces) */
+html:not(.dark) .bg-\[\#121B25\],
+html:not(.dark) .bg-\[\#111822\],
+html:not(.dark) .bg-\[\#121B25\]\/80,
+html:not(.dark) .bg-\[\#121B25\]\/90,
+html:not(.dark) .bg-\[\#121B25\]\/95 {
+  background-color: #FFFFFF !important;
+  box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.05), 0 1px 2px -1px rgba(15, 23, 42, 0.03) !important;
+}
+
+/* Secondary Container, Inset Inputs, Badges, Secondary Boxes */
+html:not(.dark) .bg-\[\#0D131B\],
+html:not(.dark) .bg-\[\#0D131B\]\/80,
+html:not(.dark) .bg-\[\#0D131B\]\/90,
+html:not(.dark) .bg-\[\#0D131B\]\/95 {
+  background-color: #F1F5F9 !important;
+}
+
+html:not(.dark) .bg-\[\#0D131B\]\/30,
+html:not(.dark) .bg-\[\#0D131B\]\/40,
+html:not(.dark) .bg-\[\#0D131B\]\/50,
+html:not(.dark) .bg-\[\#0D131B\]\/60,
+html:not(.dark) .bg-\[\#0D131B\]\/70 {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) .bg-\[\#182331\],
+html:not(.dark) .bg-\[\#182331\]\/80,
+html:not(.dark) .bg-\[\#182331\]\/90 {
+  background-color: #F1F5F9 !important;
+}
+
+html:not(.dark) .bg-\[\#253242\] {
+  background-color: #E2E8F0 !important;
+}
+
+/* Active / Selected Card Highlights (AgentWorkspace asset picker, backtest config, etc.) */
+html:not(.dark) .bg-\[\#182331\].border-\[\#00D5E8\],
+html:not(.dark) .bg-\[\#0D131B\].border-\[\#00D5E8\] {
+  background-color: #F0F9FF !important;
+  border-color: #0284C7 !important;
+}
+
+/* Completed Pipeline Stages */
+html:not(.dark) .bg-\[\#0D131B\].border-\[\#26C98A\]\/40 {
+  background-color: #F0FDF4 !important;
+  border-color: rgba(22, 163, 74, 0.35) !important;
+}
+
+/* Neutral Slate Containers in Light Mode */
+html:not(.dark) .bg-slate-800,
+html:not(.dark) .bg-slate-800\/40,
+html:not(.dark) .bg-slate-700,
+html:not(.dark) .bg-slate-600 {
+  background-color: #E2E8F0 !important;
+  color: #334155 !important;
+}
+
+/* Default Borders & Dividers */
+html:not(.dark) .border-\[\#253242\],
+html:not(.dark) .border-\[\#253242\]\/40,
+html:not(.dark) .border-\[\#253242\]\/50,
+html:not(.dark) .border-\[\#253242\]\/60,
+html:not(.dark) .border-\[\#253242\]\/70,
+html:not(.dark) .border-\[\#1B2633\],
+html:not(.dark) .border-slate-600 {
+  border-color: #E2E8F0 !important;
+}
+
+html:not(.dark) .divide-\[\#253242\]\/50 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #E2E8F0 !important;
+}
+
+/* --------------------------------------------------------------------------
+   TEXT HIERARCHY & CONTRAST
+   -------------------------------------------------------------------------- */
+
+/* In light mode, default headings/labels that used text-white become deep slate,
+   EXCEPT for buttons, links, or solid colored badges which need white text */
+html:not(.dark) .text-white:not(button):not(button *):not([class*="bg-\[\#0284C7\]"]):not([class*="bg-\[\#00D5E8\]"]):not([class*="bg-\[\#26C98A\]"]):not([class*="bg-\[\#F05265\]"]):not([class*="bg-sky"]):not([class*="bg-blue"]):not([class*="bg-emerald"]):not([class*="bg-red"]):not([class*="bg-slate-900"]) {
+  color: #0F172A !important;
+}
+
+/* Ensure buttons with solid accent colors ALWAYS have crisp white text */
+html:not(.dark) button.bg-\[\#0284C7\],
+html:not(.dark) button.bg-\[\#0284C7\] *,
+html:not(.dark) .bg-\[\#0284C7\],
+html:not(.dark) .bg-\[\#0284C7\] *,
+html:not(.dark) button.bg-\[\#00D5E8\],
+html:not(.dark) button.bg-\[\#00D5E8\] *,
+html:not(.dark) .bg-\[\#00D5E8\],
+html:not(.dark) .bg-\[\#00D5E8\] *,
+html:not(.dark) button.bg-\[\#26C98A\],
+html:not(.dark) button.bg-\[\#26C98A\] *,
+html:not(.dark) button.bg-\[\#F05265\],
+html:not(.dark) button.bg-\[\#F05265\] *,
+html:not(.dark) button.bg-slate-900,
+html:not(.dark) button.bg-slate-900 * {
+  color: #FFFFFF !important;
+}
+
+html:not(.dark) .text-slate-100 {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .text-slate-200 {
+  color: #1E293B !important;
+}
+
+html:not(.dark) .text-slate-300 {
+  color: #334155 !important;
+}
+
+html:not(.dark) .text-slate-400 {
+  color: #475569 !important; /* Crisp, readable slate-600 secondary text */
+}
+
+html:not(.dark) .text-slate-500 {
+  color: #64748B !important;
+}
+
+html:not(.dark) .text-slate-600 {
+  color: #94A3B8 !important;
+}
+
+/* --------------------------------------------------------------------------
+   BRAND ACCENT (DEEP INSTITUTIONAL SKY/CYAN FOR LIGHT MODE)
+   -------------------------------------------------------------------------- */
+
+/* Brand Cyan Text (Deep Sky-600: 5.5:1 contrast against white) */
+html:not(.dark) .text-\[\#00D5E8\],
+html:not(.dark) .text-\[\#0096C7\] {
+  color: #0284C7 !important;
+}
+
+/* Brand Cyan Borders */
+html:not(.dark) .border-\[\#00D5E8\] {
+  border-color: #0284C7 !important;
+}
+
+html:not(.dark) .border-\[\#00D5E8\]\/30,
+html:not(.dark) .border-\[\#00D5E8\]\/40,
+html:not(.dark) .border-\[\#00D5E8\]\/60 {
+  border-color: rgba(2, 132, 199, 0.4) !important;
+}
+
+/* Brand Cyan Badges & Soft Highlight Pills */
+html:not(.dark) .bg-\[\#00D5E8\]\/10,
+html:not(.dark) .bg-\[\#00D5E8\]\/20 {
+  background-color: #E0F2FE !important;
+  color: #0369A1 !important;
+  border-color: #BAE6FD !important;
+}
+
+/* Solid Primary CTA Buttons (High contrast white-on-sky) */
+html:not(.dark) .bg-\[\#00D5E8\] {
+  background-color: #0284C7 !important;
+  color: #FFFFFF !important;
+}
+
+html:not(.dark) .bg-\[\#00D5E8\] *,
+html:not(.dark) button.bg-\[\#00D5E8\] *,
+html:not(.dark) a.bg-\[\#00D5E8\] * {
+  color: #FFFFFF !important;
+  fill: #FFFFFF !important;
+}
+
+html:not(.dark) .bg-\[\#00D5E8\].text-\[\#090D12\],
+html:not(.dark) button.bg-\[\#00D5E8\].text-\[\#090D12\] {
+  color: #FFFFFF !important;
+}
+
+/* Gradient Hero Text in Light Mode (Deep Cyan to Indigo to Obsidian) */
+html:not(.dark) .bg-clip-text {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+html:not(.dark) .bg-clip-text.bg-gradient-to-r {
+  background-image: linear-gradient(135deg, #0284C7 0%, #4F46E5 55%, #0F172A 100%) !important;
+}
+
+/* Hero Gradient Card in Landing Page */
+html:not(.dark) .bg-gradient-to-b.from-\[\#121B25\]\/80.to-\[\#0D131B\]\/90 {
+  background: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04) !important;
+}
+
+/* Agent Workspace Banner */
+html:not(.dark) .bg-gradient-to-r.from-\[\#121B25\].via-\[\#182331\].to-\[\#121B25\] {
+  background: #FFFFFF !important;
+  border-color: rgba(2, 132, 199, 0.3) !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05) !important;
+}
+
+/* --------------------------------------------------------------------------
+   FINANCIAL DECISION COLORS (BUY, SELL, HOLD)
+   -------------------------------------------------------------------------- */
+
+/* BUY Green */
+html:not(.dark) .text-\[\#26C98A\],
+html:not(.dark) .text-emerald-400 {
+  color: #15803D !important; /* Green-700 */
+}
+
+html:not(.dark) .border-\[\#26C98A\] {
+  border-color: #16A34A !important;
+}
+
+html:not(.dark) .border-\[\#26C98A\]\/20,
+html:not(.dark) .border-\[\#26C98A\]\/30,
+html:not(.dark) .border-\[\#26C98A\]\/40,
+html:not(.dark) .border-\[\#26C98A\]\/50 {
+  border-color: rgba(22, 163, 74, 0.35) !important;
+}
+
+html:not(.dark) .bg-\[\#26C98A\]\/10,
+html:not(.dark) .bg-\[\#26C98A\]\/20,
+html:not(.dark) .bg-emerald-500\/10 {
+  background-color: #DCFCE7 !important;
+  color: #15803D !important;
+  border-color: #BBF7D0 !important;
+}
+
+html:not(.dark) .bg-\[\#26C98A\] {
+  background-color: #16A34A !important;
+  color: #FFFFFF !important;
+}
+
+/* SELL Red */
+html:not(.dark) .text-\[\#F05265\],
+html:not(.dark) .text-red-400 {
+  color: #DC2626 !important; /* Red-600 */
+}
+
+html:not(.dark) .border-\[\#F05265\] {
+  border-color: #DC2626 !important;
+}
+
+html:not(.dark) .border-\[\#F05265\]\/40 {
+  border-color: rgba(220, 38, 38, 0.35) !important;
+}
+
+html:not(.dark) .bg-\[\#F05265\]\/10,
+html:not(.dark) .bg-\[\#F05265\]\/20,
+html:not(.dark) .bg-red-500\/10 {
+  background-color: #FEE2E2 !important;
+  color: #B91C1C !important;
+  border-color: #FECACA !important;
+}
+
+html:not(.dark) .bg-\[\#F05265\] {
+  background-color: #DC2626 !important;
+  color: #FFFFFF !important;
+}
+
+/* HOLD Amber */
+html:not(.dark) .text-\[\#E5B454\],
+html:not(.dark) .text-amber-400 {
+  color: #B45309 !important; /* Amber-700 */
+}
+
+html:not(.dark) .border-\[\#E5B454\] {
+  border-color: #D97706 !important;
+}
+
+html:not(.dark) .border-\[\#E5B454\]\/40,
+html:not(.dark) .border-\[\#E5B454\]\/60 {
+  border-color: rgba(217, 119, 6, 0.35) !important;
+}
+
+html:not(.dark) .bg-\[\#E5B454\]\/10,
+html:not(.dark) .bg-\[\#E5B454\]\/20,
+html:not(.dark) .bg-amber-500\/10 {
+  background-color: #FEF3C7 !important;
+  color: #B45309 !important;
+  border-color: #FDE68A !important;
+}
+
+/* Asset badges: Bitcoin and Tesla */
+html:not(.dark) .text-\[\#F7931A\] {
+  color: #D97706 !important;
+}
+
+html:not(.dark) .border-\[\#F7931A\]\/40,
+html:not(.dark) .border-\[\#F7931A\]\/50 {
+  border-color: rgba(217, 119, 6, 0.4) !important;
+}
+
+html:not(.dark) .bg-\[\#F7931A\]\/20 {
+  background-color: #FEF3C7 !important;
+  color: #B45309 !important;
+}
+
+html:not(.dark) .text-\[\#E82127\] {
+  color: #DC2626 !important;
+}
+
+html:not(.dark) .border-\[\#E82127\]\/40,
+html:not(.dark) .border-\[\#E82127\]\/50 {
+  border-color: rgba(220, 38, 38, 0.4) !important;
+}
+
+html:not(.dark) .bg-\[\#E82127\]\/20 {
+  background-color: #FEE2E2 !important;
+  color: #B91C1C !important;
+}
+
+/* Blue & Purple Accents */
+html:not(.dark) .text-\[\#648CFF\] {
+  color: #2563EB !important;
+}
+
+html:not(.dark) .border-\[\#648CFF\] {
+  border-color: #3B82F6 !important;
+}
+
+html:not(.dark) .border-\[\#648CFF\]\/30,
+html:not(.dark) .border-\[\#648CFF\]\/40,
+html:not(.dark) .border-\[\#648CFF\]\/60 {
+  border-color: rgba(37, 99, 235, 0.35) !important;
+}
+
+html:not(.dark) .bg-\[\#648CFF\]\/10,
+html:not(.dark) .bg-\[\#648CFF\]\/20 {
+  background-color: #EFF6FF !important;
+  color: #1D4ED8 !important;
+  border-color: #BFDBFE !important;
+}
+
+html:not(.dark) .text-\[\#A855F7\] {
+  color: #7E22CE !important;
+}
+
+html:not(.dark) .border-\[\#A855F7\] {
+  border-color: #9333EA !important;
+}
+
+html:not(.dark) .border-\[\#A855F7\]\/40,
+html:not(.dark) .border-\[\#A855F7\]\/60 {
+  border-color: rgba(147, 51, 234, 0.35) !important;
+}
+
+html:not(.dark) .bg-\[\#A855F7\]\/20 {
+  background-color: #FAF5FF !important;
+  color: #6B21A8 !important;
+  border-color: #E9D5FF !important;
+}
+
+/* --------------------------------------------------------------------------
+   HOVER & INTERACTIVE STATES (ONLY WHEN HOVERED!)
+   -------------------------------------------------------------------------- */
+
+html:not(.dark) .hover\:bg-\[\#00D5E8\]:hover,
+html:not(.dark) .hover\:bg-\[\#19e0f2\]:hover {
+  background-color: #0369A1 !important;
+  color: #FFFFFF !important;
+}
+
+html:not(.dark) .hover\:bg-\[\#0D131B\]:hover {
+  background-color: #F1F5F9 !important;
+  color: #0F172A !important;
+}
+
+html:not(.dark) .hover\:bg-\[\#0D131B\]\/50:hover {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) .hover\:bg-\[\#121B25\]:hover {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) .hover\:bg-\[\#182331\]:hover {
+  background-color: #E2E8F0 !important;
+}
+
+html:not(.dark) .hover\:border-\[\#00D5E8\]\/40:hover,
+html:not(.dark) .hover\:border-\[\#00D5E8\]\/60:hover {
+  border-color: #0284C7 !important;
+}
+
+html:not(.dark) .hover\:border-\[\#26C98A\]\/40:hover {
+  border-color: #16A34A !important;
+}
+
+html:not(.dark) .hover\:border-\[\#648CFF\]\/40:hover {
+  border-color: #2563EB !important;
+}
+
+html:not(.dark) .hover\:border-\[\#A855F7\]\/40:hover {
+  border-color: #7E22CE !important;
+}
+
+html:not(.dark) .hover\:border-\[\#E5B454\]\/40:hover {
+  border-color: #D97706 !important;
+}
+
+html:not(.dark) .hover\:border-\[\#F05265\]\/40:hover {
+  border-color: #DC2626 !important;
+}
+
+html:not(.dark) .hover\:border-slate-500:hover {
+  border-color: #94A3B8 !important;
+}
+
+html:not(.dark) .hover\:text-\[\#00D5E8\]:hover {
+  color: #0284C7 !important;
+}
+
+html:not(.dark) .hover\:text-\[\#090D12\]:hover {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .hover\:text-white:hover {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .hover\:text-slate-200:hover {
+  color: #1E293B !important;
+}
+
+html:not(.dark) .hover\:text-slate-300:hover {
+  color: #334155 !important;
+}
+
+html:not(.dark) .hover\:text-red-400:hover {
+  color: #DC2626 !important;
+}
+
+html:not(.dark) .group:hover .group-hover\:border-\[\#00D5E8\]\/60 {
+  border-color: #0284C7 !important;
+}
+
+html:not(.dark) .group:hover .group-hover\:text-\[\#00D5E8\] {
+  color: #0284C7 !important;
+}
+
+html:not(.dark) .group:hover .group-hover\:text-slate-200 {
+  color: #1E293B !important;
+}
+
+/* --------------------------------------------------------------------------
+   SIDEBAR ACTIVE NAVIGATION
+   -------------------------------------------------------------------------- */
+
+html:not(.dark) aside button.bg-\[\#121B25\] {
+  background-color: #EFF6FF !important;
+  color: #0284C7 !important;
+  border-color: #BAE6FD !important;
+  box-shadow: 0 1px 2px rgba(2, 132, 199, 0.08) !important;
+}
+
+html:not(.dark) aside button.bg-\[\#121B25\] svg,
+html:not(.dark) aside button.bg-\[\#121B25\] span {
+  color: #0284C7 !important;
+}
+
+/* Kbd tag */
+html:not(.dark) kbd {
+  background-color: #FFFFFF !important;
+  color: #64748B !important;
+  border-color: #CBD5E1 !important;
+}
+
+/* --------------------------------------------------------------------------
+   FORM CONTROLS (INPUTS, SELECTS, TEXTAREAS)
+   -------------------------------------------------------------------------- */
+
+html:not(.dark) input:not([type="checkbox"]):not([type="radio"]),
+html:not(.dark) select,
+html:not(.dark) textarea {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+}
+
+html:not(.dark) input::placeholder,
+html:not(.dark) textarea::placeholder {
+  color: #94A3B8 !important;
+}
+
+html:not(.dark) input:focus,
+html:not(.dark) select:focus,
+html:not(.dark) textarea:focus {
+  border-color: #0284C7 !important;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15) !important;
+  outline: none !important;
+}
+
+html:not(.dark) select option {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+}
+
+html:not(.dark) input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: none !important;
+  cursor: pointer;
+}
+
+html.dark input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1) !important;
+}
+
+/* --------------------------------------------------------------------------
+   TABLES IN LIGHT MODE
+   -------------------------------------------------------------------------- */
+
+html:not(.dark) table thead tr {
+  background-color: #F8FAFC !important;
+  border-bottom: 1px solid #E2E8F0 !important;
+}
+
+html:not(.dark) table thead th {
+  color: #475569 !important;
+  font-weight: 600 !important;
+}
+
+html:not(.dark) table tbody tr {
+  border-color: #E2E8F0 !important;
+}
+
+html:not(.dark) table tbody tr:hover {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) table tbody td {
+  color: #334155 !important;
+}
+
+/* --------------------------------------------------------------------------
+   CHARTS & SVG STROKES
+   -------------------------------------------------------------------------- */
+
+html:not(.dark) .stroke-\[\#00D5E8\] {
+  stroke: #0284C7 !important;
+}
+
+html:not(.dark) .stroke-\[\#26C98A\] {
+  stroke: #16A34A !important;
+}
+
+html:not(.dark) .stroke-\[\#F05265\] {
+  stroke: #DC2626 !important;
+}
+
+html:not(.dark) .stroke-\[\#648CFF\] {
+  stroke: #2563EB !important;
+}
+
+html:not(.dark) .stroke-\[\#A855F7\] {
+  stroke: #7C3AED !important;
+}
+
+html:not(.dark) .stroke-\[\#253242\],
+html:not(.dark) line[stroke="#253242"],
+html:not(.dark) line[stroke="#1B2633"] {
+  stroke: #E2E8F0 !important;
+}
+
+html:not(.dark) circle[stroke="#090D12"] {
+  stroke: #FFFFFF !important;
+}
+
+html:not(.dark) svg text {
+  fill: #64748B !important;
+}
+
+/* SVG Chart Gradients */
+html:not(.dark) #cyanGrad stop:first-child {
+  stop-color: #0284C7 !important;
+  stop-opacity: 0.2 !important;
+}
+
+html:not(.dark) #cyanGrad stop:last-child {
+  stop-color: #0284C7 !important;
+  stop-opacity: 0.0 !important;
+}
+
+html:not(.dark) #redGrad stop:first-child {
+  stop-color: #DC2626 !important;
+  stop-opacity: 0.08 !important;
+}
+
+html:not(.dark) #redGrad stop:last-child {
+  stop-color: #DC2626 !important;
+  stop-opacity: 0.3 !important;
+}
+
+/* --------------------------------------------------------------------------
+   SHADOWS & GLOWS (CLEAN SUBTLE SHADOWS IN LIGHT MODE)
+   -------------------------------------------------------------------------- */
+
+html:not(.dark) .shadow-\[0_0_10px_rgba\(0\,213\,232\,0\.15\)\],
+html:not(.dark) .shadow-\[0_0_10px_rgba\(0\,213\,232\,0\.2\)\],
+html:not(.dark) .shadow-\[0_0_10px_rgba\(0\,213\,232\,0\.3\)\],
+html:not(.dark) .shadow-\[0_0_15px_rgba\(0\,213\,232\,0\.15\)\],
+html:not(.dark) .shadow-\[0_0_15px_rgba\(0\,213\,232\,0\.2\)\],
+html:not(.dark) .shadow-\[0_0_20px_rgba\(0\,213\,232\,0\.15\)\],
+html:not(.dark) .shadow-\[0_0_20px_rgba\(0\,213\,232\,0\.4\)\],
+html:not(.dark) .shadow-\[0_0_25px_rgba\(0\,213\,232\,0\.5\)\],
+html:not(.dark) .shadow-\[0_0_50px_rgba\(0\,213\,232\,0\.15\)\],
+html:not(.dark) .shadow-\[0_0_50px_rgba\(0\,0\,0\,0\.6\)\] {
+  box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.06), 0 1px 2px -1px rgba(15, 23, 42, 0.04) !important;
+}
+
+html:not(.dark) .bg-black\/80 {
+  background-color: rgba(15, 23, 42, 0.45) !important;
+  backdrop-filter: blur(4px);
+}
+
+/* --------------------------------------------------------------------------
+   SCROLLBARS
+   -------------------------------------------------------------------------- */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090D12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2C3A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00D5E8;
+}
+
+html:not(.dark) ::-webkit-scrollbar-track {
+  background: #F8FAFC;
+}
+
+html:not(.dark) ::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+
+html:not(.dark) ::-webkit-scrollbar-thumb:hover {
+  background: #0284C7;
+}
+
+/* Shimmer animation for live pipeline */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(0, 213, 232, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(0, 213, 232, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s infinite ease-in-out;
+}

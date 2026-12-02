@@ -1,0 +1,25 @@
+class ChatModelConfig {
+    chat_model: String
+    chat_model_type: String
+    chat_model_inference_engine: String
+    chat_endpoint: String
+    chat_system_message: String
+    chat_parameters: Mapping
+}
+
+nim_mistral: ChatModelConfig = new {
+    chat_model = "mistralai/mistral-large-4-1t-a52b"
+    chat_model_type = "chat"
+    chat_model_inference_engine = "nim"
+    chat_endpoint = "https://integrate.api.nvidia.com/v1/chat/completions"
+    chat_system_message = "You are a professional financial trading expert."
+    chat_parameters = new Mapping {
+        ["temperature"] = 0.2
+        ["top_p"] = 0.7
+    }
+}
+
+chat_model_dict = new Mapping {
+    ["nim-mistral"] = nim_mistral
+    ["llama-local"] = nim_mistral
+}
